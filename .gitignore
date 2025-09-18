@@ -1,0 +1,6 @@
+*.a
+*.o
+*.so
+.DS_Store
+*.pb.go
+.vscode
